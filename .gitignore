@@ -1,0 +1,37 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# IDE Settings
+.idea/
+.gradle/
+
+# Build Outputs
+build/
+app/build/
+*.apk
+*.aar
+*.ap_
+app/release/
+
+# Testing leftovers (Optional: if you don't want the boilerplate tests)
+app/src/test/
+app/src/androidTest/
+
+# System / OS files
+Thumbs.db
+
+# Log files
+*.log
